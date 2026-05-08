@@ -1,0 +1,12 @@
+Model,CV Train Acc,CV Test Acc,Gap,Assessment
+Random Forest (Tuned),0.9969,0.9713,0.0256,Acceptable
+SVM (Default),0.9305,0.9306,-0.0001,Acceptable
+SVM (Tuned),0.9993,0.7415,0.2578,High Overfitting
+XGBoost (Default),0.9985,0.9697,0.0288,Acceptable
+XGBoost (Tuned),0.9973,0.9704,0.0270,Acceptable
+LightGBM (Default),0.9984,0.9712,0.0273,Acceptable
+LightGBM (Tuned),1.0000,0.9709,0.0291,Acceptable
+CatBoost (Default),0.9840,0.9717,0.0123,Acceptable
+CatBoost (Tuned),1.0000,0.9712,0.0288,Acceptable
+Extra Trees (Default),1.0000,0.9704,0.0296,Acceptable
+Extra Trees (Tuned),1.0000,0.9709,0.0291,Acceptable
